@@ -1,0 +1,23 @@
+{
+  "name": "skydraft-fearless",
+  "private": false,
+  "version": "1.0.0",
+  "description": "SkyDraft: Unified League of Legends Macro Scouting & Multi-Game Fearless Draft Engine for Pro Coaching Workflows",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.2.4",
+    "@playwright/test": "^1.53.0"
+  }
+}

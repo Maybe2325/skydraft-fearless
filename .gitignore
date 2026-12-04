@@ -1,0 +1,46 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build & Dependencies
+node_modules
+dist
+dist-ssr
+*.local
+
+# Secrets & Environment Variables (Never commit keys/tokens)
+.env
+.env.*
+!.env.example
+
+# Test Artifacts
+coverage
+playwright-report
+test-results
+
+# JetBrains IDE: Track shared project config (.idea/runConfigurations, inspectionProfiles, codeStyles, vcs.xml, modules.xml)
+# Only ignore user-specific ephemeral state per JetBrains VCS best practices
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries
+.idea/shelf
+.idea/contentModel.xml
+.idea/dataSources/
+.idea/dataSources.local.xml
+.idea/httpRequests/
+
+# OS & Misc
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

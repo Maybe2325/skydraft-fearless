@@ -1,0 +1,220 @@
+{
+  "id": "grid-series-2026-lta-qf-01",
+  "title": "LTA Championship Qualifier - Bo3 Series Telemetry",
+  "format": "BO3",
+  "patch": "15.11",
+  "ourTeamId": "team-c9-blue",
+  "teams": [
+    {
+      "id": "team-c9-blue",
+      "name": "Cloud9 Blue",
+      "shortName": "C9B",
+      "region": "LTA"
+    },
+    {
+      "id": "team-obsidian-pulse",
+      "name": "Obsidian Pulse",
+      "shortName": "OBP",
+      "region": "LCK-Challengers",
+      "macroIdentityTag": "Early Mid-Jungle Skirmish & Voidgrub Control",
+      "players": [
+        { "role": "TOP", "name": "Rivenor", "signatureStyle": "Bruiser Skirmish" },
+        { "role": "JGL", "name": "Kestrel", "signatureStyle": "3-Camp River Tempo" },
+        { "role": "MID", "name": "Vesper", "signatureStyle": "Pick & Roam Mages" },
+        { "role": "BOT", "name": "Sable", "signatureStyle": "Priority Marksmen" },
+        { "role": "SUP", "name": "Aegis", "signatureStyle": "Hard Engage Roamers" }
+      ]
+    }
+  ],
+  "games": [
+    {
+      "id": "grid-game-1",
+      "sequenceNumber": 1,
+      "durationSec": 1825,
+      "blueTeamId": "team-obsidian-pulse",
+      "redTeamId": "team-c9-blue",
+      "winnerTeamId": "team-obsidian-pulse",
+      "junglePath": "BOT_TO_TOP_FULL",
+      "draftActions": [
+        { "sequence": 1, "type": "ban", "teamId": "team-obsidian-pulse", "champion": "Rumble" },
+        { "sequence": 2, "type": "ban", "teamId": "team-c9-blue", "champion": "Skarner" },
+        { "sequence": 3, "type": "ban", "teamId": "team-obsidian-pulse", "champion": "Orianna" },
+        { "sequence": 4, "type": "ban", "teamId": "team-c9-blue", "champion": "Kalista" },
+        { "sequence": 5, "type": "ban", "teamId": "team-obsidian-pulse", "champion": "Ashe" },
+        { "sequence": 6, "type": "ban", "teamId": "team-c9-blue", "champion": "Ambessa" },
+        { "sequence": 7, "type": "pick", "teamId": "team-obsidian-pulse", "champion": "K'Sante", "role": "TOP" },
+        { "sequence": 8, "type": "pick", "teamId": "team-c9-blue", "champion": "Sejuani", "role": "JGL" },
+        { "sequence": 9, "type": "pick", "teamId": "team-c9-blue", "champion": "Azir", "role": "MID" },
+        { "sequence": 10, "type": "pick", "teamId": "team-obsidian-pulse", "champion": "Vi", "role": "JGL" },
+        { "sequence": 11, "type": "pick", "teamId": "team-obsidian-pulse", "champion": "Ahri", "role": "MID" },
+        { "sequence": 12, "type": "pick", "teamId": "team-c9-blue", "champion": "Varus", "role": "BOT" },
+        { "sequence": 13, "type": "ban", "teamId": "team-c9-blue", "champion": "Nautilus" },
+        { "sequence": 14, "type": "ban", "teamId": "team-obsidian-pulse", "champion": "Braum" },
+        { "sequence": 15, "type": "ban", "teamId": "team-c9-blue", "champion": "Kai'Sa" },
+        { "sequence": 16, "type": "ban", "teamId": "team-obsidian-pulse", "champion": "Gnar" },
+        { "sequence": 17, "type": "pick", "teamId": "team-c9-blue", "champion": "Renata Glasc", "role": "SUP" },
+        { "sequence": 18, "type": "pick", "teamId": "team-obsidian-pulse", "champion": "Jhin", "role": "BOT" },
+        { "sequence": 19, "type": "pick", "teamId": "team-obsidian-pulse", "champion": "Rell", "role": "SUP" },
+        { "sequence": 20, "type": "pick", "teamId": "team-c9-blue", "champion": "Jax", "role": "TOP" }
+      ],
+      "objectives": {
+        "team-obsidian-pulse": {
+          "voidgrubsTaken": 5,
+          "firstDragonTaken": false,
+          "firstDragonTimeSec": null,
+          "heraldTaken": true,
+          "heraldPlates": 3,
+          "baronSetupLeadSec": 48,
+          "crossMapTradeSuccess": true
+        },
+        "team-c9-blue": {
+          "voidgrubsTaken": 1,
+          "firstDragonTaken": true,
+          "firstDragonTimeSec": 358,
+          "heraldTaken": false,
+          "heraldPlates": 1,
+          "baronSetupLeadSec": 18,
+          "crossMapTradeSuccess": false
+        }
+      },
+      "players": [
+        { "teamId": "team-obsidian-pulse", "name": "Rivenor", "role": "TOP", "champion": "K'Sante", "kills": 3, "deaths": 1, "assists": 7, "gd14": 420, "xpd14": 310, "csd14": 11, "roamCount": 1, "soloKills": 1, "firstTowerParticipation": true },
+        { "teamId": "team-obsidian-pulse", "name": "Kestrel", "role": "JGL", "champion": "Vi", "kills": 4, "deaths": 2, "assists": 9, "gd14": 510, "xpd14": 340, "csd14": 9, "roamCount": 4, "soloKills": 0, "firstTowerParticipation": true },
+        { "teamId": "team-obsidian-pulse", "name": "Vesper", "role": "MID", "champion": "Ahri", "kills": 5, "deaths": 1, "assists": 8, "gd14": 360, "xpd14": 280, "csd14": 10, "roamCount": 3, "soloKills": 1, "firstTowerParticipation": false },
+        { "teamId": "team-obsidian-pulse", "name": "Sable", "role": "BOT", "champion": "Jhin", "kills": 4, "deaths": 2, "assists": 7, "gd14": -140, "xpd14": -90, "csd14": -4, "roamCount": 0, "soloKills": 0, "firstTowerParticipation": false },
+        { "teamId": "team-obsidian-pulse", "name": "Aegis", "role": "SUP", "champion": "Rell", "kills": 1, "deaths": 3, "assists": 13, "gd14": 180, "xpd14": 95, "csd14": 0, "roamCount": 5, "soloKills": 0, "firstTowerParticipation": true },
+        { "teamId": "team-c9-blue", "name": "Thanatos", "role": "TOP", "champion": "Jax", "kills": 2, "deaths": 3, "assists": 3, "gd14": -420, "xpd14": -310, "csd14": -11, "roamCount": 0, "soloKills": 0, "firstTowerParticipation": false },
+        { "teamId": "team-c9-blue", "name": "Blaber", "role": "JGL", "champion": "Sejuani", "kills": 1, "deaths": 4, "assists": 5, "gd14": -510, "xpd14": -340, "csd14": -9, "roamCount": 2, "soloKills": 0, "firstTowerParticipation": false },
+        { "teamId": "team-c9-blue", "name": "Loki", "role": "MID", "champion": "Azir", "kills": 3, "deaths": 3, "assists": 4, "gd14": -360, "xpd14": -280, "csd14": -10, "roamCount": 1, "soloKills": 0, "firstTowerParticipation": false },
+        { "teamId": "team-c9-blue", "name": "Zven", "role": "BOT", "champion": "Varus", "kills": 2, "deaths": 3, "assists": 4, "gd14": 140, "xpd14": 90, "csd14": 4, "roamCount": 0, "soloKills": 0, "firstTowerParticipation": false },
+        { "teamId": "team-c9-blue", "name": "Vulcan", "role": "SUP", "champion": "Renata Glasc", "kills": 1, "deaths": 4, "assists": 6, "gd14": -180, "xpd14": -95, "csd14": 0, "roamCount": 2, "soloKills": 0, "firstTowerParticipation": false }
+      ]
+    },
+    {
+      "id": "grid-game-2",
+      "sequenceNumber": 2,
+      "durationSec": 1910,
+      "blueTeamId": "team-c9-blue",
+      "redTeamId": "team-obsidian-pulse",
+      "winnerTeamId": "team-c9-blue",
+      "junglePath": "BOT_TO_TOP_FULL",
+      "draftActions": [
+        { "sequence": 1, "type": "ban", "teamId": "team-c9-blue", "champion": "Vi" },
+        { "sequence": 2, "type": "ban", "teamId": "team-obsidian-pulse", "champion": "Skarner" },
+        { "sequence": 3, "type": "ban", "teamId": "team-c9-blue", "champion": "Rell" },
+        { "sequence": 4, "type": "ban", "teamId": "team-obsidian-pulse", "champion": "Rumble" },
+        { "sequence": 5, "type": "ban", "teamId": "team-c9-blue", "champion": "K'Sante" },
+        { "sequence": 6, "type": "ban", "teamId": "team-obsidian-pulse", "champion": "Varus" },
+        { "sequence": 7, "type": "pick", "teamId": "team-c9-blue", "champion": "Orianna", "role": "MID" },
+        { "sequence": 8, "type": "pick", "teamId": "team-obsidian-pulse", "champion": "Maokai", "role": "JGL" },
+        { "sequence": 9, "type": "pick", "teamId": "team-obsidian-pulse", "champion": "Ashe", "role": "BOT" },
+        { "sequence": 10, "type": "pick", "teamId": "team-c9-blue", "champion": "Nocturne", "role": "JGL" },
+        { "sequence": 11, "type": "pick", "teamId": "team-c9-blue", "champion": "Xayah", "role": "BOT" },
+        { "sequence": 12, "type": "pick", "teamId": "team-obsidian-pulse", "champion": "Aurora", "role": "MID" },
+        { "sequence": 13, "type": "ban", "teamId": "team-obsidian-pulse", "champion": "Rakan" },
+        { "sequence": 14, "type": "ban", "teamId": "team-c9-blue", "champion": "Nautilus" },
+        { "sequence": 15, "type": "ban", "teamId": "team-obsidian-pulse", "champion": "Gnar" },
+        { "sequence": 16, "type": "ban", "teamId": "team-c9-blue", "champion": "Renekton" },
+        { "sequence": 17, "type": "pick", "teamId": "team-obsidian-pulse", "champion": "Braum", "role": "SUP" },
+        { "sequence": 18, "type": "pick", "teamId": "team-c9-blue", "champion": "Alistar", "role": "SUP" },
+        { "sequence": 19, "type": "pick", "teamId": "team-c9-blue", "champion": "Ambessa", "role": "TOP" },
+        { "sequence": 20, "type": "pick", "teamId": "team-obsidian-pulse", "champion": "Aatrox", "role": "TOP" }
+      ],
+      "objectives": {
+        "team-obsidian-pulse": {
+          "voidgrubsTaken": 4,
+          "firstDragonTaken": false,
+          "firstDragonTimeSec": null,
+          "heraldTaken": false,
+          "heraldPlates": 1,
+          "baronSetupLeadSec": 26,
+          "crossMapTradeSuccess": false
+        },
+        "team-c9-blue": {
+          "voidgrubsTaken": 2,
+          "firstDragonTaken": true,
+          "firstDragonTimeSec": 334,
+          "heraldTaken": true,
+          "heraldPlates": 3,
+          "baronSetupLeadSec": 49,
+          "crossMapTradeSuccess": true
+        }
+      },
+      "players": [
+        { "teamId": "team-obsidian-pulse", "name": "Rivenor", "role": "TOP", "champion": "Aatrox", "kills": 2, "deaths": 4, "assists": 4, "gd14": 180, "xpd14": 120, "csd14": 5, "roamCount": 1, "soloKills": 0, "firstTowerParticipation": false },
+        { "teamId": "team-obsidian-pulse", "name": "Kestrel", "role": "JGL", "champion": "Maokai", "kills": 1, "deaths": 3, "assists": 7, "gd14": 130, "xpd14": 80, "csd14": 3, "roamCount": 3, "soloKills": 0, "firstTowerParticipation": false },
+        { "teamId": "team-obsidian-pulse", "name": "Vesper", "role": "MID", "champion": "Aurora", "kills": 3, "deaths": 4, "assists": 4, "gd14": 210, "xpd14": 150, "csd14": 7, "roamCount": 2, "soloKills": 0, "firstTowerParticipation": false },
+        { "teamId": "team-obsidian-pulse", "name": "Sable", "role": "BOT", "champion": "Ashe", "kills": 2, "deaths": 4, "assists": 5, "gd14": -220, "xpd14": -150, "csd14": -8, "roamCount": 0, "soloKills": 0, "firstTowerParticipation": false },
+        { "teamId": "team-obsidian-pulse", "name": "Aegis", "role": "SUP", "champion": "Braum", "kills": 0, "deaths": 4, "assists": 7, "gd14": -90, "xpd14": -60, "csd14": 0, "roamCount": 2, "soloKills": 0, "firstTowerParticipation": false },
+        { "teamId": "team-c9-blue", "name": "Thanatos", "role": "TOP", "champion": "Ambessa", "kills": 6, "deaths": 2, "assists": 7, "gd14": -180, "xpd14": -120, "csd14": -5, "roamCount": 1, "soloKills": 1, "firstTowerParticipation": true },
+        { "teamId": "team-c9-blue", "name": "Blaber", "role": "JGL", "champion": "Nocturne", "kills": 4, "deaths": 2, "assists": 10, "gd14": -130, "xpd14": -80, "csd14": -3, "roamCount": 3, "soloKills": 0, "firstTowerParticipation": true },
+        { "teamId": "team-c9-blue", "name": "Loki", "role": "MID", "champion": "Orianna", "kills": 4, "deaths": 1, "assists": 11, "gd14": -210, "xpd14": -150, "csd14": -7, "roamCount": 2, "soloKills": 0, "firstTowerParticipation": false },
+        { "teamId": "team-c9-blue", "name": "Zven", "role": "BOT", "champion": "Xayah", "kills": 5, "deaths": 1, "assists": 8, "gd14": 220, "xpd14": 150, "csd14": 8, "roamCount": 0, "soloKills": 0, "firstTowerParticipation": true },
+        { "teamId": "team-c9-blue", "name": "Vulcan", "role": "SUP", "champion": "Alistar", "kills": 0, "deaths": 2, "assists": 15, "gd14": 90, "xpd14": 60, "csd14": 0, "roamCount": 4, "soloKills": 0, "firstTowerParticipation": true }
+      ]
+    },
+    {
+      "id": "grid-game-3",
+      "sequenceNumber": 3,
+      "durationSec": 1765,
+      "blueTeamId": "team-obsidian-pulse",
+      "redTeamId": "team-c9-blue",
+      "winnerTeamId": "team-obsidian-pulse",
+      "junglePath": "THREE_CAMP_TOP_GANK",
+      "draftActions": [
+        { "sequence": 1, "type": "ban", "teamId": "team-obsidian-pulse", "champion": "Orianna" },
+        { "sequence": 2, "type": "ban", "teamId": "team-c9-blue", "champion": "Vi" },
+        { "sequence": 3, "type": "ban", "teamId": "team-obsidian-pulse", "champion": "Nocturne" },
+        { "sequence": 4, "type": "ban", "teamId": "team-c9-blue", "champion": "K'Sante" },
+        { "sequence": 5, "type": "ban", "teamId": "team-obsidian-pulse", "champion": "Ambessa" },
+        { "sequence": 6, "type": "ban", "teamId": "team-c9-blue", "champion": "Rell" },
+        { "sequence": 7, "type": "pick", "teamId": "team-obsidian-pulse", "champion": "Rumble", "role": "TOP" },
+        { "sequence": 8, "type": "pick", "teamId": "team-c9-blue", "champion": "Skarner", "role": "JGL" },
+        { "sequence": 9, "type": "pick", "teamId": "team-c9-blue", "champion": "Varus", "role": "BOT" },
+        { "sequence": 10, "type": "pick", "teamId": "team-obsidian-pulse", "champion": "Xin Zhao", "role": "JGL" },
+        { "sequence": 11, "type": "pick", "teamId": "team-obsidian-pulse", "champion": "Taliyah", "role": "MID" },
+        { "sequence": 12, "type": "pick", "teamId": "team-c9-blue", "champion": "Corki", "role": "MID" },
+        { "sequence": 13, "type": "ban", "teamId": "team-c9-blue", "champion": "Nautilus" },
+        { "sequence": 14, "type": "ban", "teamId": "team-obsidian-pulse", "champion": "Braum" },
+        { "sequence": 15, "type": "ban", "teamId": "team-c9-blue", "champion": "Kalista" },
+        { "sequence": 16, "type": "ban", "teamId": "team-obsidian-pulse", "champion": "Poppy" },
+        { "sequence": 17, "type": "pick", "teamId": "team-c9-blue", "champion": "Leona", "role": "SUP" },
+        { "sequence": 18, "type": "pick", "teamId": "team-obsidian-pulse", "champion": "Ezreal", "role": "BOT" },
+        { "sequence": 19, "type": "pick", "teamId": "team-obsidian-pulse", "champion": "Neeko", "role": "SUP" },
+        { "sequence": 20, "type": "pick", "teamId": "team-c9-blue", "champion": "Gnar", "role": "TOP" }
+      ],
+      "objectives": {
+        "team-obsidian-pulse": {
+          "voidgrubsTaken": 6,
+          "firstDragonTaken": false,
+          "firstDragonTimeSec": null,
+          "heraldTaken": true,
+          "heraldPlates": 4,
+          "baronSetupLeadSec": 54,
+          "crossMapTradeSuccess": true
+        },
+        "team-c9-blue": {
+          "voidgrubsTaken": 0,
+          "firstDragonTaken": true,
+          "firstDragonTimeSec": 344,
+          "heraldTaken": false,
+          "heraldPlates": 0,
+          "baronSetupLeadSec": 21,
+          "crossMapTradeSuccess": false
+        }
+      },
+      "players": [
+        { "teamId": "team-obsidian-pulse", "name": "Rivenor", "role": "TOP", "champion": "Rumble", "kills": 6, "deaths": 1, "assists": 6, "gd14": 680, "xpd14": 440, "csd14": 15, "roamCount": 2, "soloKills": 1, "firstTowerParticipation": true },
+        { "teamId": "team-obsidian-pulse", "name": "Kestrel", "role": "JGL", "champion": "Xin Zhao", "kills": 4, "deaths": 2, "assists": 10, "gd14": 490, "xpd14": 310, "csd14": 8, "roamCount": 4, "soloKills": 1, "firstTowerParticipation": true },
+        { "teamId": "team-obsidian-pulse", "name": "Vesper", "role": "MID", "champion": "Taliyah", "kills": 3, "deaths": 1, "assists": 11, "gd14": 330, "xpd14": 240, "csd14": 9, "roamCount": 4, "soloKills": 0, "firstTowerParticipation": false },
+        { "teamId": "team-obsidian-pulse", "name": "Sable", "role": "BOT", "champion": "Ezreal", "kills": 3, "deaths": 1, "assists": 6, "gd14": -90, "xpd14": -50, "csd14": -3, "roamCount": 0, "soloKills": 0, "firstTowerParticipation": false },
+        { "teamId": "team-obsidian-pulse", "name": "Aegis", "role": "SUP", "champion": "Neeko", "kills": 2, "deaths": 3, "assists": 11, "gd14": 220, "xpd14": 130, "csd14": 0, "roamCount": 5, "soloKills": 0, "firstTowerParticipation": true },
+        { "teamId": "team-c9-blue", "name": "Thanatos", "role": "TOP", "champion": "Gnar", "kills": 1, "deaths": 4, "assists": 2, "gd14": -680, "xpd14": -440, "csd14": -15, "roamCount": 0, "soloKills": 0, "firstTowerParticipation": false },
+        { "teamId": "team-c9-blue", "name": "Blaber", "role": "JGL", "champion": "Skarner", "kills": 1, "deaths": 3, "assists": 5, "gd14": -490, "xpd14": -310, "csd14": -8, "roamCount": 2, "soloKills": 0, "firstTowerParticipation": false },
+        { "teamId": "team-c9-blue", "name": "Loki", "role": "MID", "champion": "Corki", "kills": 3, "deaths": 3, "assists": 2, "gd14": -330, "xpd14": -240, "csd14": -9, "roamCount": 1, "soloKills": 0, "firstTowerParticipation": false },
+        { "teamId": "team-c9-blue", "name": "Zven", "role": "BOT", "champion": "Varus", "kills": 2, "deaths": 3, "assists": 4, "gd14": 90, "xpd14": 50, "csd14": 3, "roamCount": 0, "soloKills": 0, "firstTowerParticipation": false },
+        { "teamId": "team-c9-blue", "name": "Vulcan", "role": "SUP", "champion": "Leona", "kills": 1, "deaths": 5, "assists": 5, "gd14": -220, "xpd14": -130, "csd14": 0, "roamCount": 2, "soloKills": 0, "firstTowerParticipation": false }
+      ]
+    }
+  ]
+}
