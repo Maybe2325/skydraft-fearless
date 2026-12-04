@@ -29,7 +29,7 @@
   ```
 - **Live Demo ("Try It Out") URL**:
   ```text
-  [INSERT LIVE URL AFTER GITHUB PAGES / CLOUDFLARE PAGES DEPLOY]
+  https://maybe2325.github.io/skydraft-fearless/
   ```
 - **Demo Video URL (YouTube, Public, < 3:00)**:
   ```text

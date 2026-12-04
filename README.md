@@ -1,7 +1,7 @@
 # SkyDraft
 
 > **Cloud9 x JetBrains: Sky's The Limit Hackathon 2026** — *Category 2 (League of Legends): Macro Scouting & Draft Management System*  
-> **Bonus Prize Case Study**: [`AI_SHOWCASE.md`](AI_SHOWCASE.md) | **Mathematical & Engine Methodology**: [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) | **中文文档**: [`README_ZH.md`](README_ZH.md)
+> **Live Workbench Demo**: [https://maybe2325.github.io/skydraft-fearless/](https://maybe2325.github.io/skydraft-fearless/) | **Bonus Prize Case Study**: [`AI_SHOWCASE.md`](AI_SHOWCASE.md) | **Methodology**: [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) | **中文文档**: [`README_ZH.md`](README_ZH.md)
 
 **SkyDraft** is a zero-backend, deterministic TypeScript workbench that unifies **quantitative League of Legends macro scouting** with a **coupled multi-game Bo3/Bo5 Fearless Draft simulator and 2-ply minimax draft advisor**.
 

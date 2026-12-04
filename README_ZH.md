@@ -1,7 +1,7 @@
 # SkyDraft — 英雄联盟宏观侦察与无畏征召（Fearless Draft）工作台
 
 > **Cloud9 x JetBrains: Sky's The Limit Hackathon 2026** — *Category 2 (League of Legends): 宏观侦察与 BP 管理系统*  
-> **AI 工作流案例研究**：[`AI_SHOWCASE.md`](AI_SHOWCASE.md) | **算法与方法论**：[`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) | **English Documentation**：[`README.md`](README.md)
+> **在线演示（免登录免 Key）**：[https://maybe2325.github.io/skydraft-fearless/](https://maybe2325.github.io/skydraft-fearless/) | **AI 工作流案例研究**：[`AI_SHOWCASE.md`](AI_SHOWCASE.md) | **算法与方法论**：[`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) | **English**：[`README.md`](README.md)
 
 **SkyDraft** 是一款纯前端、确定性计算的 TypeScript 职业教练工作台，将**量化宏观侦察分析**与**跨局 Bo3/Bo5 无畏征召（Fearless Draft）状态机及 2-Ply Minimax 博弈推荐引擎**深度耦合在同一界面中。
 
