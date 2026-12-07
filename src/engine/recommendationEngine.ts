@@ -481,7 +481,6 @@ function evaluateSingleCandidate(
   macroFit = roundTo(clamp(macroFit, 15, 99), 1);
 
   // 5. POOL PINCH SCORE (driven by Fearless Vulnerability Index)
-  let poolPinch = 26;
   const relevantPinchRoles = champ.roles.filter((r) =>
     actionType === 'BAN' ? otherOpenRoles.includes(r) : actingOpenRoles.includes(r) || r === targetRole
   );
@@ -537,7 +536,7 @@ function evaluateSingleCandidate(
     }
   }
 
-  poolPinch = roundTo(clamp(bestPinchScore, 15, 99), 1);
+  const poolPinch = roundTo(clamp(bestPinchScore, 15, 99), 1);
   if (bestPinchReason) reasons.push(bestPinchReason);
 
   // 6. CONSERVATION PENALTY (Bo5 Hard/Soft early game S-tier scarcity protection)

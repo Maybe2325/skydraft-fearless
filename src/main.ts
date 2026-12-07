@@ -479,7 +479,14 @@ async function handleLoadSample(kind: 'GRID' | 'CSV'): Promise<void> {
   try {
     const res = await fetch(url);
     if (!res.ok) {
-      throw new Error(`HTTP ${res.status} fetching ${url}`);
+      appState.coachBriefUi.lastParseResult = {
+        ok: false,
+        formatDetected: 'UNKNOWN',
+        errors: [`Failed to fetch sample data (HTTP ${res.status} fetching ${url}).`],
+        warnings: [],
+      };
+      refreshApp();
+      return;
     }
     const text = await res.text();
     appState.coachBriefUi.importPayloadText = text;

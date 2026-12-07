@@ -488,8 +488,7 @@ function parseNativeSkydraftJson(
       oppPicks[r] = oppId;
 
       const ourRaw = g.ourPicks?.[r] ?? 'ksante';
-      const ourId = resolveChampionId(ourRaw) ?? ourRaw;
-      ourPicks[r] = ourId;
+      ourPicks[r] = resolveChampionId(ourRaw) ?? ourRaw;
     }
 
     const oppBans = (g.opponentBans ?? []).map((b) => resolveChampionId(b) ?? b);

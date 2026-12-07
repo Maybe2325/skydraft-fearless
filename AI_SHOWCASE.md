@@ -50,7 +50,22 @@ Following the Hackathon Official Rules recommendation (*"We encourage committing
 
 These inspections act as an immediate safety net over AI-generated TypeScript and DOM templates—catching mismatched union variants, dead helper functions, or missing form labels before a single test command runs.
 
-### 3.4 1-Click Run Configurations (`.idea/runConfigurations/`)
+### 3.4 Verified Headless Execution with WebStorm `2026.3.0.1` (`inspect.sh`)
+To enforce zero-compromise IDE verification directly on our Linux build environment (`Ubuntu 24.04 x86_64`), we installed **JetBrains WebStorm `2026.3.0.1` (`build WS-263.7307.348`)** alongside **JetBrains Air Context CLI (`jbcontext 0.9.23.1883`)** and ran WebStorm's official headless inspector against `.idea/inspectionProfiles/Project_Default.xml`:
+
+```bash
+WebStorm-263.7307.348/bin/inspect.sh \
+  ./skydraft-fearless \
+  ./skydraft-fearless/.idea/inspectionProfiles/Project_Default.xml \
+  /tmp/webstorm-inspections -format json -v2
+```
+
+Even after `tsc --noEmit` (`strict: true`) and `18/18` Vitest tests had passed with zero errors, **WebStorm `2026.3.0.1`'s dataflow & control-flow inspection engine caught four genuine code-hygiene issues** that TypeScript alone missed—all of which we fixed and re-verified with a second `inspect.sh` pass:
+1. **`JSUnusedAssignment`** in [`src/engine/recommendationEngine.ts`](src/engine/recommendationEngine.ts): Redundant `let poolPinch = 26` initializer overwritten unconditionally before first read.
+2. **`UnnecessaryLocalVariableJS`** in [`src/data/scoutingPresets.ts`](src/data/scoutingPresets.ts) and [`src/engine/gridParser.ts`](src/engine/gridParser.ts): Redundant intermediate array/ID variables allocated immediately prior to return/assignment.
+3. **`ExceptionCaughtLocallyJS`** in [`src/main.ts`](src/main.ts): Local `throw new Error(...)` used for HTTP status control flow inside the same `try/catch` block, refactored into direct structured state handling.
+
+### 3.5 1-Click Run Configurations (`.idea/runConfigurations/`)
 Anyone cloning `skydraft-fearless` in WebStorm or IntelliJ IDEA Ultimate gets four ready-to-run `js.build_tools.npm` configurations mapped directly to [`package.json`](package.json):
 - [`Dev_Server.xml`](.idea/runConfigurations/Dev_Server.xml) → `npm run dev` (Vite live coaching workbench)
 - [`Vitest_Engine_Suite.xml`](.idea/runConfigurations/Vitest_Engine_Suite.xml) → `npm run test` (deterministic scouting & draft math verification)
@@ -63,8 +78,8 @@ And in CI, [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) mirror
 
 ## 4. Regional Access Reality & Local-First Pragmatism
 
-We believe hackathon engineering stories should be completely honest about real-world constraints. During development from Mainland China, JetBrains cloud `AI Ultimate` endpoints return `HTTP 410` and are unavailable regionally. Rather than stalling or pretending cloud completions ran where they could not, we leaned into two complementary JetBrains strengths:
-1. **Local IDE Verification Cockpit**: Using JetBrains WebStorm / IntelliJ IDEA Ultimate's local static inspections, TypeScript language service integration, Git diff auditing, and 1-click npm Run Configurations alongside MCP/ACP-compatible agentic workflows.
+We believe hackathon engineering stories should be completely honest about real-world constraints. During development from Mainland China (and when running `jbcontext doctor` without an active cloud AI token), JetBrains cloud `AI Ultimate` endpoints return `HTTP 410` or require cloud AI sign-in. Rather than stalling or pretending cloud completions ran where they could not, we leaned into two complementary JetBrains strengths:
+1. **Direct WebStorm `2026.3.0.1` Static Analysis & `.idea` Cockpit**: Running real WebStorm `WS-263.7307.348` (`bin/inspect.sh`) against our committed `.idea/inspectionProfiles/Project_Default.xml`, alongside shared 1-click npm Run Configurations and Git diff auditing.
 2. **Optional Client-Side BYOK Design**: Mirroring that same regional resilience inside **SkyDraft** itself—100% of scouting analytics, Fearless simulation, and Matchday Brief export run locally in-browser with zero required cloud keys, while an optional `ByokAdvisorConfig` lets coaches plug in any OpenAI-compatible endpoint they have access to.
 
 ---

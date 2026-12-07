@@ -107,7 +107,7 @@ function buildSpatialEventsForGame(
   };
 
   const p = pathCoords[junglePath];
-  const events: MapSpatialEvent[] = [
+  return [
     {
       id: `${gameId}-path`,
       x: p.x,
@@ -182,7 +182,6 @@ function buildSpatialEventsForGame(
       timestampLabel: '24:40',
     },
   ];
-  return events;
 }
 
 function makeRoleDeltas(
